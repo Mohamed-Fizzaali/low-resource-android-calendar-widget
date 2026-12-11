@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Outer clock ring (Shadow) -->
+    <path
+        android:pathData="M 50,5 A 45,45 0 1 0 50,95 A 45,45 0 1 0 50,5"
+        android:strokeWidth="3.5"
+        android:strokeColor="#66000000"/>
+
+    <!-- Outer clock ring (Core) -->
+    <path
+        android:pathData="M 50,5 A 45,45 0 1 0 50,95 A 45,45 0 1 0 50,5"
+        android:strokeWidth="2"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.8"/>
+
+    <!-- 1 o'clock marker -->
+    <path
+        android:pathData="M 72.50,11.03 L 70.50,14.49"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 72.50,11.03 L 70.50,14.49"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 2 o'clock marker -->
+    <path
+        android:pathData="M 88.97,27.50 L 85.51,29.50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 88.97,27.50 L 85.51,29.50"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 3 o'clock marker -->
+    <path
+        android:pathData="M 95.00,50.00 L 88.00,50.00"
+        android:strokeWidth="4.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 95.00,50.00 L 88.00,50.00"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 4 o'clock marker -->
+    <path
+        android:pathData="M 88.97,72.50 L 85.51,70.50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 88.97,72.50 L 85.51,70.50"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 5 o'clock marker -->
+    <path
+        android:pathData="M 72.50,88.97 L 70.50,85.51"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 72.50,88.97 L 70.50,85.51"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 6 o'clock marker -->
+    <path
+        android:pathData="M 50.00,95.00 L 50.00,88.00"
+        android:strokeWidth="4.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 50.00,95.00 L 50.00,88.00"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 7 o'clock marker -->
+    <path
+        android:pathData="M 27.50,88.97 L 29.50,85.51"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 27.50,88.97 L 29.50,85.51"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 8 o'clock marker -->
+    <path
+        android:pathData="M 11.03,72.50 L 14.49,70.50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 11.03,72.50 L 14.49,70.50"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 9 o'clock marker -->
+    <path
+        android:pathData="M 5.00,50.00 L 12.00,50.00"
+        android:strokeWidth="4.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 5.00,50.00 L 12.00,50.00"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 10 o'clock marker -->
+    <path
+        android:pathData="M 11.03,27.50 L 14.49,29.50"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 11.03,27.50 L 14.49,29.50"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 11 o'clock marker -->
+    <path
+        android:pathData="M 27.50,11.03 L 29.50,14.49"
+        android:strokeWidth="2.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 27.50,11.03 L 29.50,14.49"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+    <!-- 12 o'clock marker -->
+    <path
+        android:pathData="M 50.00,5.00 L 50.00,12.00"
+        android:strokeWidth="4.5"
+        android:strokeColor="#66000000"
+        android:strokeLineCap="round"/>
+    <path
+        android:pathData="M 50.00,5.00 L 50.00,12.00"
+        android:strokeWidth="3"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"/>
+
+    <!-- Center dot hub -->
+    <path
+        android:pathData="M 50,48 A 2,2 0 1 0 50,52 A 2,2 0 1 0 50,48"
+        android:strokeWidth="1.5"
+        android:strokeColor="#66000000"
+        android:fillColor="#FFFFFF" />
+</vector>
